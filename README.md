@@ -13,3 +13,10 @@ Videos e roteiros sao processados no navegador; localStorage e permissoes perten
 
 Orcamento inicial: 128 MB de RAM, 128 MB de disco e 10% de CPU.
 Esta copia nao altera o codigo funcional do HTML nem a hospedagem Hostinger.
+
+## Contêiner no EasyPanel
+
+Para usar este piloto no EasyPanel, crie um serviço exclusivo com fonte
+GitHub, branch `main`, builder Dockerfile e porta interna `3000`. Use HTTPS
+no domínio do piloto para liberar câmera e microfone. Verifique `/healthz`
+antes de abrir a interface no navegador.
